@@ -13,7 +13,9 @@ UNRELEASED
 * changed: Refactoring of `path_helper` module
 * changed: renamed keyword `acquisition_description` to `experiment_description` in `initialize_experiment` of copier classes; the old keyword is deprecated and will be removed in a future release
 * changed: disentangle order of states in `HabituationChoiceWorldSession`
-* fixed: ITI durations in `ChoiceWorldSession` and `HabituationChoiceWorldSession`
+* changed: `ITI_DELAY_SECS` now defines the whole ITI; its default changed from 0.5 s to 1.0 s
+* changed: the exit state of each trial lasts 0.5 s and state machines are validated before each trial (see Deprecation Notes)
+* fixed: ITI durations in `ChoiceWorldSession` and `HabituationChoiceWorldSession`: the actual ITI was ~0.5 s instead of 1.0 s, and ~2.5 s instead of 1.5 s for ImagingChoiceWorld (see "Inter-Trial Interval" in the documentation)
 
 -------------------------------
 
