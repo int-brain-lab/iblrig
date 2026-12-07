@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" width="760" height="170" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <title>Inter-trial interval (ITI)</title>
+  <rect width="760" height="170" fill="#ffffff"/>
+
+  <!-- ITI bracket -->
+  <path d="M 200 44 V 36 H 440 V 44" fill="none" stroke="#333333" stroke-width="1.5"/>
+  <text x="320" y="28" text-anchor="middle" font-weight="bold" fill="#333333">ITI</text>
+
+  <!-- timeline segments -->
+  <rect x="20" y="52" width="180" height="40" fill="#5b8cc0"/>
+  <text x="110" y="77" text-anchor="middle" fill="#ffffff">feedback</text>
+
+  <rect x="200" y="52" width="240" height="40" fill="#c8c8c8"/>
+
+  <rect x="440" y="52" width="180" height="40" fill="#c8c8c8"/>
+  <text x="530" y="77" text-anchor="middle" fill="#333333">quiescent period</text>
+
+  <rect x="620" y="52" width="120" height="40" fill="#5b8cc0"/>
+  <text x="680" y="77" text-anchor="middle" fill="#ffffff">stimulus</text>
+
+  <!-- event markers -->
+  <line x1="200" y1="46" x2="200" y2="110" stroke="#333333" stroke-width="1.5"/>
+  <text x="200" y="126" text-anchor="middle" fill="#333333">stimulus offset</text>
+
+  <line x1="440" y1="46" x2="440" y2="110" stroke="#333333" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="440" y="126" text-anchor="middle" fill="#333333">start of next trial</text>
+
+  <line x1="620" y1="46" x2="620" y2="110" stroke="#333333" stroke-width="1.5"/>
+  <text x="620" y="126" text-anchor="middle" fill="#333333">stimulus onset</text>
+
+  <!-- grey screen bracket -->
+  <path d="M 200 144 V 152 H 620 V 144" fill="none" stroke="#888888" stroke-width="1.5"/>
+  <text x="410" y="166" text-anchor="middle" fill="#666666">grey screen</text>
+</svg>

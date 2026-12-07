@@ -8,9 +8,9 @@
    :hidden:
 
    installation
-   usage
-   reference
-   hardware
+   usage/index
+   reference/index
+   hardware/index
    developer_guide
    faq
    deprecation_notes
