@@ -39,7 +39,7 @@ intersphinx_mapping = {
     'numpy': ('https://numpy.org/doc/stable/', None),
     'pandas': ('https://pandas.pydata.org/docs/', None),
     'scipy': ('https://docs.scipy.org/doc/scipy/', None),
-    'one:': ('https://int-brain-lab.github.io/ONE/', None),
+    'one': ('https://int-brain-lab.github.io/ONE/', None),
     'pydantic': ('https://docs.pydantic.dev/latest/', None),
     'iblenv': ('https://docs.internationalbrainlab.org/', None),
     'pyserial': ('https://pyserial.readthedocs.io/en/latest/', None),
