@@ -7,15 +7,20 @@ UNRELEASED
 * added: Online Plots are stored as PNG and added to Alyx as a Session Note
 * added: Parameter to define grouping variable for Online Plots
 * added: `FRAMECLOCK_CHANNEL` hardware setting for Neurophotometrics
+* added: `DEFAULT_CHANNELS` hardware setting to choose stereo, left or right sound output
 * changed: Refactored methods for creating sound waveforms
 * changed: Updated debiasing routine for readability (no functional changes)
 * changed: Refactoring of GUI code
 * changed: Refactoring of `path_helper` module
 * changed: renamed keyword `acquisition_description` to `experiment_description` in `initialize_experiment` of copier classes; the old keyword is deprecated and will be removed in a future release
-* changed: disentangle order of states in `HabituationChoiceWorldSession`
+* changed: in `HabituationChoiceWorldSession` the go cue now follows the stimulus onset, and the stimulus is hidden within the trial
 * changed: `ITI_DELAY_SECS` now defines the whole ITI; its default changed from 0.5 s to 1.0 s
 * changed: the exit state of each trial lasts 0.5 s and state machines are validated before each trial (see Deprecation Notes)
+* changed: support for the Xonar sound card is deprecated
+* changed: neurophotometrics data are no longer validated with ibl-photometry during transfer
 * fixed: ITI durations in `ChoiceWorldSession` and `HabituationChoiceWorldSession`: the actual ITI was ~0.5 s instead of 1.0 s, and ~2.5 s instead of 1.5 s for ImagingChoiceWorld (see "Inter-Trial Interval" in the documentation)
+* fixed: typo in the name of the neurophotometrics digital inputs dataset (`_neurophotometrics_fpData.digitalInputs.pqt`)
+* fixed: camera acquisition log could not be moved when the session folder is on another drive
 
 -------------------------------
 
