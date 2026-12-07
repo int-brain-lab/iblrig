@@ -18,7 +18,7 @@ To initiate a task through the graphical user interface, open a Windows PowerShe
 
 These commands activate the necessary environment and launch the IBLRIG Wizard GUI as shown below:
 
-.. figure:: img/gui.png
+.. figure:: ../img/gui.png
    :alt: A screenshot of IBL Rig Wizard
    :align: center
 
@@ -60,7 +60,7 @@ Online Plots
 Tasks that inherit from :class:`~iblrig.base_choice_world.ActiveChoiceWorldSession` will display interactive online plots during an ongoing session.
 These plots are designed to provide real-time feedback during the task, allowing users to visualize key metrics and performance indicators as the experiment progresses.
 
-.. figure:: img/online_plot.gif
+.. figure:: ../img/online_plot.gif
    :alt: Interactive Online Plots
    :align: center
 
@@ -147,7 +147,7 @@ Interfacing with Alyx
 Although this is not mandatory, the IBLRIG GUI is designed to interface with `Alyx <https://github.com/cortex-lab/alyx>`_, the International Brain Laboratory's database.
 This feature allows users to access their subjects and projects directly from the GUI, without the need to manually enter this information.
 
-To enable this feature, you must have an Alyx account and have configured your database URL and credentials as mentioned  :doc:`installation`.
+To enable this feature, you must have an Alyx account and have configured your database URL and credentials as mentioned  :doc:`/installation`.
 
 - The *subjects* available are the set of alyx subjects that are alive, not stock, and belong to the lab defined in the `iblrig_settings.py` file.
 - The *projects* available are the set of projects of which the current user is a participant. Login to Alyx > Subjects > Projects to check your projects.

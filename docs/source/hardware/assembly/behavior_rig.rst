@@ -9,7 +9,7 @@ training rig used for the steering-wheel task.
 
    This page covers the physical rig, wiring, and hardware checks. For current
    IBLRIG v8 software installation and configuration, see :doc:`/installation`.
-   For operating instructions, see :doc:`/usage`.
+   For operating instructions, see :doc:`/usage/index`.
 
 For parts, quantities, and purchasing information, see
 :doc:`/hardware/bom/behavior_rig`.

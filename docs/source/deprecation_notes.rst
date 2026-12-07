@@ -40,7 +40,7 @@ Also check the ``ITI_DELAY_SECS`` set in your task's ``task_parameters.yaml``: i
 Each trial's state machine is now validated before it is run. A task raises a ``ValueError`` if no state moves to
 ``'exit'`` on ``Tup``, if such states have differing timers, or if they don't raise BNC1. A warning is logged if the exit
 state doesn't last 0.5 s, or if any state moves to ``'exit'`` on an event other than ``Tup``. See
-:doc:`reference_iti` for the ITI across versions of IBLRIG.
+:doc:`/reference/iti` for the ITI across versions of IBLRIG.
 
 
 8.28.0: Handling of Camera and Initial Delay

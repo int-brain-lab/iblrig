@@ -58,7 +58,7 @@ to open the raw data file you wish to display.
    venv\scripts\Activate.ps1
    viewephys
 
-.. image:: img/viewephys.png
+.. image:: ../img/viewephys.png
   :width: 800
   :alt: Alternative text
 

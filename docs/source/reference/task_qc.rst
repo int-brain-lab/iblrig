@@ -13,7 +13,7 @@ When run at a behavior rig, they are computed using the Bpod data, without align
 .. tip::
 
      The Task QC metrics definitions can be found in this `documentation page <https://int-brain-lab.github.io/iblenv/_autosummary/ibllib.qc.task_metrics.html>`__.
-     See :doc:`this page <reference_write_your_own_task>` on how to write QC checks for a custom task protocol.
+     See :doc:`this page <write_your_own_task>` on how to write QC checks for a custom task protocol.
 
 
 Some are essential, i.e. if they fail you should immediately take action and verify your rig,
@@ -100,7 +100,7 @@ Once the session is registered on Alyx
         This is useful if the value of the metric is ``0``.
 
     .. warning::
-        If an :ref:`essential metric <reference_task_qc:Metrics definitions>` fails, run the Task QC Viewer to investigate why.
+        If an :ref:`essential metric <reference/task_qc:Metrics definitions>` fails, run the Task QC Viewer to investigate why.
 
 2. **Run the taskQC Viewer to investigate**
 

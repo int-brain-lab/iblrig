@@ -12,7 +12,7 @@ All tasks inherit from the :class:`iblrig.base_tasks.BaseSession` class, which p
     -   read hardware parameters and rig parameters
     -   optionally interfaces with the `Alyx experimental database <https://github.com/cortex-lab/alyx>`_
     -   creates the folder structure for the session
-    -   writes the task and rig parameters, log, and :doc:`experiment description files <../reference_description_file>`
+    -   writes the task and rig parameters, log, and :doc:`experiment description files <description_file>`
 
 Additionally the :mod:`iblrig.base_tasks` module provides "hardware mixins". Those are classes that provide hardware-specific functionalities, such as connecting to a Bpod or a rotary encoder. They are composed with the :class:`~.iblrig.base_tasks.BaseSession` class to create a task.
 
@@ -60,7 +60,7 @@ Examples
 .. admonition:: Where to write your task
     :class: seealso
 
-    After the :doc:`installation of iblrig <../installation>` the `project extraction <https://github.com/int-brain-lab/project_extraction>`_ repository is located at the root of the C: drive.
+    After the :doc:`installation of iblrig </installation>` the `project extraction <https://github.com/int-brain-lab/project_extraction>`_ repository is located at the root of the C: drive.
     New tasks should be added to the ``C:\project_extraction\iblrig_custom_tasks`` folder to be made visible by the `iblrig` GUI.
     We use a convention that the task name starts with the author identifier, followed by an underscore, followed by the task name, such as `olivier_awesomeChoiceWorld`.
 
