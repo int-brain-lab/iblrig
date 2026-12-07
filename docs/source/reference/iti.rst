@@ -50,9 +50,9 @@ calculation and resets ``ITI_DELAY_SECS`` to 1.0 s. The actual ITI was:
      - 1.0 s
 
 The affected sessions are flagged by the Alyx data notices *Task ITI gradually increases*, *Incorrect ITI (1.5s)* and
-*Incorrect ITI (0.5s)*. ``brainbox.io.one.load_iti`` returns the actual ITI of each trial for sessions of any version.
-The exception is habituation sessions extracted with ibllib < 2.27.0, which need to be extracted again. From ibllib 4.2.0,
-the Task QC metric ``check_iti_delays`` tests against the intended ITI, so sessions acquired with IBLRIG < 8.30.0 are
-expected to fail it.
+*Incorrect ITI (0.5s)*. :py:func:`brainbox.io.one.load_iti` returns the actual ITI of each trial for sessions of any
+version. The exception is habituation sessions extracted with ibllib < 2.27.0, which need to be extracted again. From
+ibllib 4.2.0, the Task QC metric :py:func:`~ibllib.qc.task_metrics.check_iti_delays` tests against the intended ITI, so
+sessions acquired with IBLRIG < 8.30.0 are expected to fail it.
 
 For custom tasks that define their own state machine, see the :doc:`deprecation notes </deprecation_notes>` for 8.30.0.
